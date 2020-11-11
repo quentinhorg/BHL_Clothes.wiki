@@ -1,10 +1,10 @@
-**En étant connecté**, vous pouvez consulter le catalogue, voir les informations d’un vêtement, faire une recherche, ajouter un avis et une note, gérer votre compte (modifier vos information, voir le suivi de votre commande, voir vos commandes et vos factures), gérer votre panier (ajouter, supprimer un article, paiement) et contacter l’entreprise. 
+**En étant connecté**, vous pouvez consulter le catalogue, voir les informations d’un vêtement, faire une recherche, ajouter un avis et une note, gérer votre compte (modifier vos informations, voir le suivi de votre commande, voir vos commandes et vos factures), gérer votre panier (ajouter, supprimer un article, paiement) et contacter l’entreprise. 
 
 → Consulter le catalogue est possible depuis la page d’accueil et depuis la barre de navigation (parcourir le catalogue, femme, homme, mixte). 
 
 → Les informations du vêtement sont disponibles en cliquant directement sur le produit choisi via le catalogue. 
 
-→ Si vous voulez laisser un avis, rendez-vous sur la page du vêtement. L’espace avis est situé en-dessous. 
+→ Si vous voulez laisser un avis, rendez-vous sur la page du vêtement. L’espace avis est situé en dessous. 
 
 → Faire une recherche est possible grâce à la barre de navigation. Pour faire une recherche avancée, il faut aller sur le catalogue et choisir les critères. 
 
