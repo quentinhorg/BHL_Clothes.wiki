@@ -16,5 +16,7 @@
 
 * Pour procéder au paiement, il faut être sur la page « Panier » et cliquer sur le bouton adéquat. Un récapitulatif de votre commande vous sera proposé et vous pourrez payer. 
 
+* En bas de page, vous avez la possibilité de contacter l'entreprise via un formulaire.
+
 
 **En n’étant pas connecté**, vous avez la possibilité de consulter le catalogue, contacter l’entreprise, gérer votre panier et de vous inscrire. 
