@@ -1,4 +1,6 @@
 # Les dossier:
+
+### Architecture du projet (dossier) :
 _Nous utilisons une architechure MVC_
 
 | Dossier / fichier  | Rôle | Contenu principal |
@@ -29,4 +31,3 @@ _Nous utilisons une architechure MVC_
 
 ---
 
-### Architecture du projet (dossier) :
